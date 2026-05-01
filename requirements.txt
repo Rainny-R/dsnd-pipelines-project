@@ -1,4 +1,7 @@
-scikit-learn
+numpy
 pandas
-spacy
+scikit-learn
+matplotlib
+seaborn
 notebook
+spacy

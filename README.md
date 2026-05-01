@@ -1,54 +1,55 @@
-# README Template
+# Customer Review Recommendation (Pipeline Project)
 
-Below is a template provided for use when building your README file for students.
-
-# Project Title
-
-Project description goes here.
+End-to-end **scikit-learn** pipeline to predict whether a customer **recommends** a clothing item from numeric, categorical, and text review features. Preprocessing is wrapped in a single **`Pipeline`** with **`ColumnTransformer`**; tuning uses **`GridSearchCV`**; evaluation uses a held-out test set.
 
 ## Getting Started
 
-Instructions for how to get a copy of the project running on your local machine.
+Detailed setup, data paths, and submission notes are in **[`starter/README.md`](starter/README.md)**.
 
 ### Dependencies
 
-```
-Examples here
-```
+See [`requirements.txt`](requirements.txt). Core stack: `numpy`, `pandas`, `scikit-learn`, `matplotlib`, `seaborn`, `notebook`; optional `spacy`.
 
 ### Installation
 
-Step by step explanation of how to get a dev environment running.
+From this directory (`dsnd-pipelines-project/`):
 
-List out the steps
+```bash
+python -m venv .venv
+```
 
+Windows PowerShell:
+
+```bash
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
 ```
-Give an example here
-```
+
+Then open the notebook from the `starter/` folder (see `starter/README.md`).
 
 ## Testing
 
-Explain the steps needed to run any automated tests
+No separate automated test suite. Run the notebook with **Kernel → Restart & Run All** and verify metrics and outputs.
 
 ### Break Down Tests
 
-Explain what each test does and why
-
-```
-Examples here
-```
+- All code cells run without errors.  
+- Train/test split occurs before any model fit or grid search.  
+- Reported metrics reflect evaluation on the test split only.
 
 ## Project Instructions
 
-This section should contain all the student deliverables for this project.
+Primary artifact: completed notebook under **`starter/`** (e.g. `starter.ipynb`). Ensure relative paths to `starter/data/reviews.csv` remain correct. See **`starter/README.md`** for layout and methods summary.
 
 ## Built With
 
-* [Item1](www.item1.com) - Description of item
-* [Item2](www.item2.com) - Description of item
-* [Item3](www.item3.com) - Description of item
-
-Include all items used to build project.
+* [NumPy](https://numpy.org/)
+* [pandas](https://pandas.pydata.org/)
+* [scikit-learn](https://scikit-learn.org/)
+* [Matplotlib](https://matplotlib.org/)
+* [seaborn](https://seaborn.pydata.org/)
+* [Project Jupyter](https://jupyter.org/)
+* [spaCy](https://spacy.io/) (optional)
 
 ## License
 
